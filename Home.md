@@ -9,3 +9,6 @@ Today Avi developed the the logo for our "business", we have now decided finally
 
 FEBRUARY 17 2017 - 2/17/17//
 Today we more rigidly defined the details for our website content.  Due to this change, I have devised a formal name for the business.  "Johnson Family Tech Distributors" it's easy, elegant and to the point.  In light of this name change it has come to my attention that I will need an equal change in regards to the logo.  Base HTML work is has now officially begun.  Hopefully the logo will be completed shortly.
+
+FEBRUARY 23 2017 - 2/23/17//
+Today we finished some logos for our website.  We also uploaded a CSS template to use to make our site more official.
